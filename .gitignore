@@ -1,0 +1,17 @@
+# IDEA
+.idea/
+*.iml
+*.iws
+
+# Компиляция
+out/
+target/
+*.class
+
+# Система
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
